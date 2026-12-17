@@ -1,7 +1,11 @@
+import { Heading } from "./components/Heading";
+import "./styles/global.css";
+import "./styles/theme.css";
+
 export function App() {
 	return (
 		<>
-			<h1>Oi</h1>
+			<Heading />
 			<p>
 				commodi pariatur numquam incidunt ducimus, soluta quis beatae voluptates
 				esse alias nemo vitae laudantium et inventore. Reprehenderit ullam
